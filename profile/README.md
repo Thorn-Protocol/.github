@@ -1,23 +1,32 @@
 # Welcome to Thorn Protocol
 
 ## Protocol Document
+
 [Medium](https://thornprotocol.medium.com/)
 
 [User guide](https://docs.thornprotocol.com/)
 
 ## Project Link
 
+### Stable Swap DEX
+
 Stable Swap Contract: https://github.com/Thorn-Protocol/Thorn-protocol-contract
 
 AI Wallet Contract: https://github.com/Thorn-Protocol/account-abstraction-contract
 
-Landing Page: https://thornprotocol.com/
+### OmniFarming
+
+V2 Vault Contract: https://github.com/Thorn-Protocol/omni-v2-core-contracts
+
+V2 Strateies Contract: https://github.com/Thorn-Protocol/omni-V2-strategy-contracts/tree/main
+
+V2 OffChain Server: https://github.com/Thorn-Protocol/omni-v2-off-chain-server
 
 ## Contact
 
 ## Bug Tracker
 
-Bug Tracker Link: 
+Bug Tracker Link:
 
 [Thorn-contract-core](https://github.com/Thorn-Protocol/Thorn-protocol-contract/issues)
 
