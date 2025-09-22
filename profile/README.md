@@ -18,7 +18,7 @@ AI Wallet Contract: https://github.com/Thorn-Protocol/account-abstraction-contra
 
 V2 Vault Contract: https://github.com/Thorn-Protocol/omni-v2-core-contracts
 
-V2 Strateies Contract: https://github.com/Thorn-Protocol/omni-V2-strategy-contracts/tree/main
+V2 Strateies Contract: https://github.com/Thorn-Protocol/omni-V2-strategy-contracts
 
 V2 OffChain Server: https://github.com/Thorn-Protocol/omni-v2-off-chain-server
 
