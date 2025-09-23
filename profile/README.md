@@ -16,11 +16,13 @@ AI Wallet Contract: https://github.com/Thorn-Protocol/account-abstraction-contra
 
 ### OmniFarming
 
+![alt text](./img/omni-abstract.png)
+
 V2 Vault Contract: https://github.com/Thorn-Protocol/omni-v2-core-contracts
 
-V2 Strateies Contract: https://github.com/Thorn-Protocol/omni-V2-strategy-contracts
+V2 Strategies Contract: https://github.com/Thorn-Protocol/omni-V2-strategy-contracts
 
-V2 OffChain Server: https://github.com/Thorn-Protocol/omni-v2-off-chain-server
+V2 OffChain Agent: https://github.com/Thorn-Protocol/omni-v2-off-chain-server
 
 ## Contact
 
